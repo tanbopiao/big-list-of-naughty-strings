@@ -1,4 +1,5 @@
 # Big List of Naughty Strings
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 The Big List of Naughty Strings is an evolving list of strings which have a high probability of causing issues when used as user-input data. This is intended for use in helping both automated and manual QA testing; useful for whenever your QA engineer [walks into a bar](http://www.sempf.net/post/On-Testing1).
 
 ## Why Test Naughty Strings?
@@ -62,3 +63,18 @@ MIT
 
 - 保存价值：4.7 万星、MIT 许可的恶意/刁钻输入字符串清单，覆盖 Unicode 边角、控制字符、注入向量、本地化陷阱等类别；上游自 2024-04 起停更，属高价值无人维护仓库。
 - 利用方案：作为评测线与语音纠错表的模糊测试语料，按类别抽样注入输入校验、存储与展示链路；配合本地适配器（blns loader）按类别加载与过滤。
+
+
+## FAQ
+
+**What is big-list-of-naughty-strings?**
+big-list-of-naughty-strings is a community preservation fork of [big-list-of-naughty-strings](minimaxir/big-list-of-naughty-strings) maintained by the tanbopiao preservation network, kept aligned with the network's curation standard and actively maintained.
+
+**How does this relate to the upstream project?**
+All credit for the original project belongs to the upstream authors. This repository preserves their work with attribution and license intact, and adds ongoing maintenance on top; it is not affiliated with or endorsed by the upstream project.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**What license does it use?**
+The upstream license is preserved as-is (see LICENSE).
